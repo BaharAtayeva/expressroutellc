@@ -33,17 +33,17 @@ const Home: React.FC = () => {
           <div className="text-center max-w-3xl mx-auto mb-16">
             <h4 className="text-brand-orange font-bold uppercase tracking-wider mb-2"></h4>
             <h2 className="text-4xl font-bold text-brand-navy mb-4">About Our Company</h2>
-            <p className="text-slate-600 text-lg">Express Route LLC is a fast-growing, professional trucking carrier serving customers across the United States. Based in Texas, we are expanding rapidly driven by our unwaring commitment to reliability, communication, and safety.</p>
+            <p className="text-slate-600 text-lg">Express Route LLC is a fast-growing, professional trucking carrier serving customers across the United States. Based in Texas, we are expanding rapidly driven by our unwavering commitment to reliability, communication, and safety.</p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <FeatureCard 
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+            {/*<FeatureCard
               icon={<Zap strokeWidth={1.0} size={32} />} 
               title="Power-Only Services" 
               desc="Specializing in flexible power-only solutions with plans to expand into Reefer and Flatbed divisions." 
-            />
+            />*/}
             <FeatureCard 
-              icon={<Plane strokeWidth={1.0} size={32} />} 
+              icon={<Truck strokeWidth={1.0} size={32} />}
               title="Nationwide Coverage" 
               desc="Operating across the US with a strong regional presence in Texas. We go where you need us." 
             />
@@ -57,15 +57,18 @@ const Home: React.FC = () => {
       </section>
 
       {/* Why Choose Us */}
-      <section className="py-24 bg-white">
-        <div className="container mx-auto px-4 flex flex-col lg:flex-row items-center gap-16">
+     <section className="py-24 bg-white">
+        <div className="container mx-auto px-4 flex flex-col lg:flex-row items-center gap-24">
           <div className="lg:w-1/2">
             <div className="relative">
+            
               <img 
-                src="/cascadia.jpeg" 
+                src="/cascadia3.jpeg" 
                 alt="Logistics warehouse" 
                 className="rounded-lg shadow-2xl z-10 relative"
               />
+
+
             
               <div className="absolute -top-10 -left-10 w-full h-full border-2 border-brand-orange rounded-lg z-0 hidden md:block"></div>
             </div>
@@ -110,7 +113,7 @@ const Home: React.FC = () => {
       <section className="py-24 bg-white">
         <div className="container mx-auto px-4 flex flex-col lg:flex-row items-center gap-16">
           
-          {/* 1. KISIM: YAZILAR (SOL TARAFTA) */}
+         
           <div className="lg:w-1/2">
             <h4 className="text-brand-orange font-bold uppercase tracking-wider mb-2">FREIGHTLINER</h4>
             <h2 className="text-4xl font-bold text-brand-navy mb-6">Cascadia Evolution</h2>
@@ -118,10 +121,9 @@ const Home: React.FC = () => {
               Our drivers navigate success with precision and power, behind the wheel of top-tier Freightliner Cascadia trucks. At Express Route LLC, we pride ourselves on delivering excellence on every mile, ensuring your cargo is in the hands of the best and rolling with the finest fleet on the road.
             </p>
 
-            {/* İki Sütunlu Yapı: Features ve Truck Info */}
+         
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
-              
-              {/* Features Listesi (Yeşil Tikli) */}
+            
               <div>
                 <h3 className="font-bold text-brand-navy text-lg mb-4">Features</h3>
                 <ul className="space-y-3">
@@ -169,7 +171,7 @@ const Home: React.FC = () => {
           <div className="lg:w-1/2">
             <div className="relative">
               <img 
-                src="/cascadia2.jpeg" 
+                src="/c3.jpg" 
                 alt="Logistics warehouse" 
                 className="rounded-lg shadow-2xl z-10 relative w-full h-auto object-cover mx-auto"
               />
@@ -194,7 +196,7 @@ const Home: React.FC = () => {
       >
         <div className="absolute inset-0 bg-brand-navy/90"></div>
         <div className="container mx-auto px-4 relative z-10">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-8 max-w-5xl mx-auto">
             <Stat value="10K+" label="Shipments Delivered" />
             
             <Stat value="400+" label="Corporate Clients" />
